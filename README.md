@@ -4,7 +4,7 @@ A lightweight, high-performance **Chrome Extension (Manifest V3)** that brings i
 
 Made with ❤️ by **Yashvir Gaming**
 
-<img width="2560" height="1440" alt="Insta Magnifier PRO-Cover" src="https://github.com/user-attachments/assets/a1a47f4b-ba66-489e-bc23-6ab2c91c4b7a" />
+<img alt="Insta Magnifier PRO-Cover" src="https://github.com/user-attachments/assets/a1a47f4b-ba66-489e-bc23-6ab2c91c4b7a" style="max-width: 100%; height: auto; border-radius: 10px;" />
 
 ---
 
